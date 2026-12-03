@@ -1,8 +1,5 @@
 <?php
 return [
-  '{displayName} cannot attend Event "{contentTitle}" on {dateTime}.' => '{displayName} non può partecipare all\'evento "{contentTitle}" il {dateTime}.',
-  '{displayName} is invited to Event "{contentTitle}" on {dateTime}.' => '{displayName} è invitato all\'evento "{contentTitle}" il {dateTime}.',
-  '{displayName} might be attending Event "{contentTitle}" on {dateTime}.' => '{displayName} potrebbe partecipare all\'evento "{contentTitle}" il {dateTime}.',
   ':count Attending' => ':count Partecipanti',
   ':count Declined' => ':count Rifiutati',
   ':count Invited' => ':count Invitati',
@@ -51,7 +48,7 @@ return [
   'Recurrence' => 'Ricorrenza',
   'Reminder' => 'Promemoria',
   'Reset filters' => 'Reimposta filtri',
-  'Select' => '',
+  'Select' => 'Seleziona',
   'Select event type...' => 'Seleziona il tipo di evento....',
   'Select...' => 'Selezionare...',
   'Settings' => 'Impostazioni',
@@ -62,5 +59,8 @@ return [
   'View' => 'Vista',
   'You are invited, please select your role:' => 'Sei invitato, seleziona il tuo ruolo:',
   '{count} Participants' => '{count} Partecipanti',
+  '{displayName} cannot attend Event "{contentTitle}" on {dateTime}.' => '{displayName} non può partecipare all\'evento "{contentTitle}" il {dateTime}.',
   '{displayName} is attending Event "{contentTitle}" on {dateTime}.' => '',
+  '{displayName} is invited to Event "{contentTitle}" on {dateTime}.' => '{displayName} è invitato all\'evento "{contentTitle}" il {dateTime}.',
+  '{displayName} might be attending Event "{contentTitle}" on {dateTime}.' => '{displayName} potrebbe partecipare all\'evento "{contentTitle}" il {dateTime}.',
 ];
