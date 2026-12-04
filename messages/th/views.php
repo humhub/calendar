@@ -22,7 +22,7 @@ return [
   'Back' => 'กลับ',
   'Calendars' => 'ปฏิทิน',
   'Close' => 'ปิด',
-  'Decline' => 'ลดลง',
+  'Decline' => 'ปฏิเสธ',
   'Declined' => '',
   'Defaults' => 'ค่าเริ่มต้น',
   'Entire Network' => '',

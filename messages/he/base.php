@@ -2,7 +2,7 @@
 
 return [
     'Edit' => 'עריכה',
-    'Enable' => 'פעיל',
+    'Enable' => 'הפעל',
     'Enabled' => 'הופעל',
     'Next' => 'הבא',
     'Time Zone' => 'אזור זמן',

@@ -54,7 +54,7 @@ return [
     'Invalid frequency given' => 'Navedena je neispravna učestalost',
     'Invalid interval given' => 'Naveden je nevažeći interval',
     'Invalid week day selection' => 'Nevažeći odabir dana u nedelji',
-    'Invite' => 'Poziv',
+    'Invite' => 'Pozovi',
     'List' => 'Lista',
     'Location' => 'Lokacija',
     'Manage entries' => 'Upravljaj unosima',

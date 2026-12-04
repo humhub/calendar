@@ -22,7 +22,7 @@ return [
     'One year' => 'Один год',
     'Only show top menu item and snippet if the module is installed in the users profile' => 'Показывать в боковой панели и верхнем меню только в том случае, если модуль установлен в профиле пользователя.',
     'Reminder' => 'Напоминание',
-    'Reset' => 'Сброс',
+    'Reset' => 'Сбросить',
     'Show snippet' => 'Показать виджет',
     'Birthdays' => '',
     'By default birthdays are only shown for your own profile and for followed users. If activated, birthdays of all otherwise visible users are shown in the calendar and dashboard snippet, no matter which "Calendars" filter is currently selected.' => '',

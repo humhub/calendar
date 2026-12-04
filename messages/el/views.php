@@ -59,7 +59,7 @@ return [
   'Snippet' => 'Απόσπασμα',
   'Title' => 'Τίτλος',
   'Undecided' => '',
-  'View' => 'Θέα',
+  'View' => 'Προβολή',
   'You are invited, please select your role:' => '',
   '{count} Participants' => '',
   '{displayName} is attending Event "{contentTitle}" on {dateTime}.' => '',

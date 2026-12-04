@@ -27,7 +27,7 @@ return [
     'Only show top menu item and snippet if the module is installed in the users profile' => 'Показване на горния елемент от менюто и фрагмента само ако модулът е инсталиран в потребителския профил',
     'Participation' => 'Участие',
     'Reminder' => 'Напомняне',
-    'Reset' => 'Нулиране',
+    'Reset' => 'Нулирай',
     'Show snippet' => 'Показване на фрагмент',
     'There are currently no event types available.' => 'Понастоящем няма налични типове събития.',
     'Upcoming events snippet' => 'Фрагмент за предстоящи събития',

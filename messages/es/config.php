@@ -34,7 +34,7 @@ return [
     'Only show top menu item and snippet if the module is installed in the users profile' => 'Mostrar sólo el elemento y el fragmento del menú superior si el módulo está instalado en el perfil del usuario',
     'Participation' => 'Participación',
     'Reminder' => 'Recordatorio',
-    'Reset' => 'Recomponer',
+    'Reset' => 'Restablecer',
     'Show snippet' => 'Mostrar snippet',
     'There are currently no event types available.' => 'Ahora mismo no hay tipos de evento disponibles.',
     'Upcoming events snippet' => 'Snippet de próximos eventos',
