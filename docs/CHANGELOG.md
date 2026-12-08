@@ -3,6 +3,7 @@ Changelog
 
 1.10.0 (Unreleased)
 -------------------
+- Enh: The acceptance tests wait for the notification bell, which the core mounts once the page is ready (humhub/humhub#8878)
 - Fix: The first occurrence deleted from a recurring event did not increase the event's sequence for calendar apps (found through humhub/humhub#8850)
 - Enh: A participant's status is a neutral badge of the core 1.20 (`Badge::neutral()`, humhub/humhub#8894)
 - Fix: A calendar dialog that fails to load shows its error once: the core's `Modal.load()` now shows it and closes the dialog itself (humhub/humhub#8889)

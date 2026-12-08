@@ -138,7 +138,9 @@ class CreateSpaceEntryCest
         $I->amUser1(true);
 
         $I->expectTo('see the add and cancel notification');
-        // The bell is covered by the top bar container for a webdriver click, so open the menu by script
+        // The bell is covered by the top bar container for a webdriver click, so open the menu by script, once the
+        // core has mounted it
+        $I->waitForElement('#icon-notifications', 10);
         $I->jsClick('#icon-notifications');
         $I->waitForText('Notifications', 5, '.notifications');
         $I->waitForText('Admin Tester added you to the event', 5, '.notifications');
