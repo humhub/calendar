@@ -1,7 +1,7 @@
 <?php
 return [
   '<strong>Calendar</strong> export' => '',
-  'CalDAV' => '',
+  'CalDAV' => 'CalDAV',
   'CalDAV (earlier password)' => '',
   'CalDAV address' => '',
   'Connect a calendar app' => '',
