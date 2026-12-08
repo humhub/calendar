@@ -3,6 +3,7 @@ Changelog
 
 1.10.0 (Unreleased)
 -------------------
+- Fix: The first occurrence deleted from a recurring event did not increase the event's sequence for calendar apps (found through humhub/humhub#8850)
 - Enh: A participant's status is a neutral badge of the core 1.20 (`Badge::neutral()`, humhub/humhub#8894)
 - Fix: A calendar dialog that fails to load shows its error once: the core's `Modal.load()` now shows it and closes the dialog itself (humhub/humhub#8889)
 - Fix: The days of the months before and after in the month view in the body colour on a fill instead of at 30% opacity (contrast 1.6:1)
