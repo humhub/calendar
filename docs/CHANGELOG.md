@@ -3,6 +3,7 @@ Changelog
 
 1.10.0 (Unreleased)
 -------------------
+- Fix: A calendar dialog that fails to load shows its error once: the core's `Modal.load()` now shows it and closes the dialog itself (humhub/humhub#8889)
 - Fix: The days of the months before and after in the month view in the body colour on a fill instead of at 30% opacity (contrast 1.6:1)
 - Fix: The filter bar's captions are the labels of their fields, which had no name for screen readers
 - Enh: Cards instead of Bootstrap 3 panels, the upcoming events as `SidebarCard`, sizes in rem and the text styles of the core 1.20 (humhub/humhub#8777)
