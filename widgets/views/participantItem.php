@@ -36,7 +36,7 @@ use yii\helpers\Html;
                 'class' => 'form-control',
             ]) ?>
         <?php else : ?>
-            <?= Badge::light(ParticipantItem::getStatusTitle($entry->participation->getParticipationStatus($user))) ?>
+            <?= Badge::neutral(ParticipantItem::getStatusTitle($entry->participation->getParticipationStatus($user))) ?>
         <?php endif; ?>
     </div>
     <?php if ($entry->content->canEdit()) : ?>
