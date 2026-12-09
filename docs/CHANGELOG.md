@@ -4,6 +4,7 @@ Changelog
 1.9.10 (Unreleased)
 -------------------
 - Fix #753: Use the Manage Settings permission for module configuration to match the Configure button
+- Fix #754: Restrict the global Calendar configuration controller to global settings
 
 1.9.9 (November 9, 2026)
 ------------------------
