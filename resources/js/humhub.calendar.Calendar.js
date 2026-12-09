@@ -218,9 +218,8 @@ humhub.module('calendar.Calendar', function (module, require, $) {
                             modal.global.$.one('hidden.bs.modal submitted', function () {
                                 that.fetch();
                             });
-                        }).catch(function (e) {
-                            modal.global.close();
-                            module.log.error(e, true);
+                        }).catch(function () {
+                            // Shown and closed by Modal.load()
                         });
 
                         that.fullCalendar.unselect();
@@ -343,9 +342,8 @@ humhub.module('calendar.Calendar', function (module, require, $) {
             modal.global.$.one('hidden.bs.modal submitted', function () {
                 that.fetch();
             });
-        }).catch(function (e) {
-            modal.global.close();
-            module.log.error(e, true);
+        }).catch(function () {
+            // Shown and closed by Modal.load()
         });
 
         this.fullCalendar.unselect();
@@ -404,9 +402,8 @@ humhub.module('calendar.Calendar', function (module, require, $) {
                 modal.global.$.one('hidden.bs.modal', function () {
                     that.fetch();
                 });
-            }).catch(function (e) {
-                module.log.error(e, true);
-                modal.global.close();
+            }).catch(function () {
+                // Shown and closed by Modal.load()
             });
         } else {
             client.pjax.redirect(eventProps.viewUrl);

@@ -130,6 +130,7 @@ class RecurrenceHelper
     {
         $exdateStr = $root->getExdate();
         if (empty($exdateStr)) {
+            CalendarUtils::incrementSequence($root);
             return $exdate->getRecurrenceId();
         }
 
