@@ -6,7 +6,7 @@
  *
  */
 
-use humhub\modules\admin\permissions\ManageModules;
+use humhub\modules\admin\permissions\ManageSettings;
 use humhub\widgets\bootstrap\Badge;
 use humhub\widgets\modal\ModalButton;
 use yii\helpers\Html;
@@ -31,7 +31,7 @@ use yii\helpers\Html;
             <?= Badge::info(Yii::t('CalendarModule.base', 'global')) ?>
         <?php endif; ?>
     </span>
-    <?php if (!$isSpaceGlobal || Yii::$app->user->can([ManageModules::class])) : ?>
+    <?php if (!$isSpaceGlobal || Yii::$app->user->can([ManageSettings::class])) : ?>
     <span class="input-group-text">
         <?= ModalButton::primary()
             ->load($editUrl)

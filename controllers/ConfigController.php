@@ -8,11 +8,12 @@
 
 namespace humhub\modules\calendar\controllers;
 
-use humhub\modules\admin\permissions\ManageModules;
+use humhub\modules\admin\permissions\ManageSettings;
 use humhub\modules\calendar\models\ExportSettings;
 use humhub\modules\calendar\models\MenuSettings;
 use humhub\modules\calendar\models\SnippetModuleSettings;
 use Yii;
+use yii\web\BadRequestHttpException;
 
 class ConfigController extends AbstractConfigController
 {
@@ -23,9 +24,21 @@ class ConfigController extends AbstractConfigController
     /**
      * @inheritdoc
      */
+    public function beforeAction($action)
+    {
+        if ($this->contentContainer !== null) {
+            throw new BadRequestHttpException();
+        }
+
+        return parent::beforeAction($action);
+    }
+
+    /**
+     * @inheritdoc
+     */
     public function getAccessRules()
     {
-        return [['permissions' => ManageModules::class]];
+        return [['permission' => ManageSettings::class]];
     }
 
     public function getAccess()

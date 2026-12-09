@@ -25,6 +25,11 @@ Changelog
 - Enh: Deprecated `ui`/`stream` classes and Font Awesome icons replaced by the 1.20 ones and Tabler icons
 - Fix: A mention in a new entry sends the mention only, the texts are processed while saving, not again for every generated recurrence (humhub/humhub#8788)
 
+1.9.10 (Unreleased)
+-------------------
+- Fix #753: Use the Manage Settings permission for module configuration to match the Configure button
+- Fix #754: Restrict the global Calendar configuration controller to global settings
+
 1.9.9 (November 9, 2026)
 ------------------------
 - Fix #741: Reminders were only sent for the first 500 upcoming events of the reminder period, and all upcoming instances of recurring events were persisted by the reminder process
