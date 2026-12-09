@@ -1,6 +1,10 @@
 Changelog
 =========
 
+1.9.10 (Unreleased)
+-------------------
+- Fix #753: Use the Manage Settings permission for module configuration to match the Configure button
+
 1.9.9 (November 9, 2026)
 ------------------------
 - Fix #741: Reminders were only sent for the first 500 upcoming events of the reminder period, and all upcoming instances of recurring events were persisted by the reminder process

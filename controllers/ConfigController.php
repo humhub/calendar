@@ -8,7 +8,7 @@
 
 namespace humhub\modules\calendar\controllers;
 
-use humhub\modules\admin\permissions\ManageModules;
+use humhub\modules\admin\permissions\ManageSettings;
 use humhub\modules\calendar\models\ExportSettings;
 use humhub\modules\calendar\models\MenuSettings;
 use humhub\modules\calendar\models\SnippetModuleSettings;
@@ -25,7 +25,7 @@ class ConfigController extends AbstractConfigController
      */
     public function getAccessRules()
     {
-        return [['permissions' => ManageModules::class]];
+        return [['permission' => ManageSettings::class]];
     }
 
     public function getAccess()
