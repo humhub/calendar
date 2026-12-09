@@ -13,12 +13,25 @@ use humhub\modules\calendar\models\ExportSettings;
 use humhub\modules\calendar\models\MenuSettings;
 use humhub\modules\calendar\models\SnippetModuleSettings;
 use Yii;
+use yii\web\BadRequestHttpException;
 
 class ConfigController extends AbstractConfigController
 {
     public $requireContainer = false;
 
     public $subLayout = "@humhub/modules/admin/views/layouts/main";
+
+    /**
+     * @inheritdoc
+     */
+    public function beforeAction($action)
+    {
+        if ($this->contentContainer !== null) {
+            throw new BadRequestHttpException();
+        }
+
+        return parent::beforeAction($action);
+    }
 
     /**
      * @inheritdoc
