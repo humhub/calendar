@@ -5,6 +5,7 @@ Changelog
 -------------------
 - Fix #753: Use the Manage Settings permission for module configuration to match the Configure button
 - Fix #754: Restrict the global Calendar configuration controller to global settings
+- Fix #755: The "Event types" filter was missing in space and profile calendars that only use global event types
 
 1.9.9 (November 9, 2026)
 ------------------------

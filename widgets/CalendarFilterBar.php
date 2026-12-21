@@ -14,7 +14,6 @@ use humhub\modules\calendar\models\CalendarEntry;
 use humhub\modules\calendar\models\CalendarEntryType;
 use humhub\modules\content\components\ActiveQueryContent;
 use humhub\modules\content\helpers\ContentContainerHelper;
-use humhub\modules\content\models\ContentTag;
 use Yii;
 
 /**
@@ -87,10 +86,10 @@ class CalendarFilterBar extends Widget
     public function run()
     {
         $currentContentContainer = ContentContainerHelper::getCurrent();
-        $typesQuery = ContentTag::find()->where(['type' => CalendarEntryType::class]);
-        if ($currentContentContainer) {
-            $typesQuery->andWhere(['contentcontainer_id' => $currentContentContainer->contentcontainer_id]);
-        }
+        // In a container, offer the filter for its own and the global types, like the type picker does
+        $typesQuery = $currentContentContainer
+            ? CalendarEntryType::findByContainer($currentContentContainer, true)
+            : CalendarEntryType::find();
         $this->showTypes = $this->showTypes && $typesQuery->exists();
 
         $typeSelection = [];
