@@ -42,10 +42,8 @@ class ParticipationCest
         $I->cantSee('Allow option', '#globalModal');
 
         $I->click('Save', '#globalModal');
-        $I->wait(1);
 
-        $I->click('Participant Event');
-        $I->waitForText('Participant Description', 10, '#globalModal');
+        $this->openParticipantEvent($I);
         $I->dontSee('Attend', '#globalModal button');
         $I->dontSee('Maybe', '#globalModal button');
         $I->dontSee('Decline', '#globalModal button');
@@ -60,8 +58,7 @@ class ParticipationCest
 
         $I->click('Save', '#globalModal');
         $I->seeSuccess();
-        $I->click('Participant Event');
-        $I->waitForText('Participant Description', 10, '#globalModal');
+        $this->openParticipantEvent($I);
         $I->see('Attend', '#globalModal button');
         $I->see('Maybe', '#globalModal button');
         $I->see('Decline', '#globalModal button');
@@ -72,10 +69,8 @@ class ParticipationCest
         $I->click('[for="calendarentry-allow_decline"]', '#globalModal');
         $I->click('[for="calendarentry-allow_maybe"]', '#globalModal');
         $I->click('Save', '#globalModal');
-        $I->wait(1);
 
-        $I->click('Participant Event');
-        $I->waitForText('Participant Description', 10, '#globalModal');
+        $this->openParticipantEvent($I);
         $I->see('Attend', '#globalModal button');
         $I->dontSee('Maybe', '#globalModal button');
         $I->dontSee('Decline', '#globalModal button');
@@ -85,5 +80,18 @@ class ParticipationCest
         $I->click('1 Attending', '#globalModal');
         $I->waitForText('Participants', 10, '#globalModal');
         $I->see('Admin Tester', '#globalModal');
+    }
+
+    private function openParticipantEvent(AcceptanceTester $I): void
+    {
+        $selector = '#calendar .fc-event[aria-label="Participant Event"]';
+
+        $I->waitForElementNotVisible('#globalModal');
+        // Reload the calendar to verify the saved event without a pending refresh from the previous modal.
+        $I->reloadPage();
+        $I->waitForElementVisible($selector);
+        $I->waitForElementNotVisible('#calendar-overview-loader .hh-loader');
+        $I->click($selector);
+        $I->waitForText('Participant Description', 10, '#globalModal');
     }
 }
