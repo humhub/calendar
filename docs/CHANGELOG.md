@@ -24,6 +24,7 @@ Changelog
 - Enh: Colour tokens of the core 1.20 instead of the deprecated ones (humhub/humhub#8707)
 - Enh: Deprecated `ui`/`stream` classes and Font Awesome icons replaced by the 1.20 ones and Tabler icons
 - Fix: A mention in a new entry sends the mention only, the texts are processed while saving, not again for every generated recurrence (humhub/humhub#8788)
+- Fix: Reload the calendar before reopening a saved event in the participation acceptance test to avoid stale event elements
 
 1.9.10 (Unreleased)
 -------------------
