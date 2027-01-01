@@ -29,7 +29,7 @@ class CalendarDateFormatValidator extends Validator
      */
     public function validateAttribute($model, $attribute)
     {
-        $value = $model->$attribute;
+        $value = $model->{$attribute};
         $timeValue = $model->{$this->timeField};
 
         try {

@@ -1,6 +1,10 @@
 Changelog
 =========
 
+1.9.11 (Unreleased)
+-------------------
+- Enh: Automated code refactoring for HumHub 1.19 using Rector
+
 1.9.10 (December 21, 2026)
 --------------------------
 - Fix #753: Use the Manage Settings permission for module configuration to match the Configure button
